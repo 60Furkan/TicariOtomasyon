@@ -1,8 +1,8 @@
 #  C# & DevExpress Gelişmiş Ticari Otomasyon Sistemi
 
-Bu proje; modern bir işletmenin stok, cari (müşteri/firma), fatura, personel, gider ve kasa yönetimini tek bir merkezden güvenli ve optimize bir şekilde gerçekleştirebilmesi amacıyla geliştirilmiş **Kurumsal (Enterprise) düzeyde bir masaüstü otomasyon yazılımıdır**.
+> Bu proje, **Murat Yücedağ** hocanın Udemy üzerindeki uygulamalı eğitim serisi takip edilerek geliştirilmiştir. Eğitim mimarisi referans alınarak proje dosyaları optimize edilmiş, kaynak kodlar gereksiz derleme (build) dosyalarından arındırılmış, SQL veritabanı yedekleri (`Veritabani_Yedekleri`) modüler hale getirilmiş ve GitHub standartlarına uygun olarak dökümante edilmiştir.
 
-Proje; ilişkisel veritabanı mimarisi, gelişmiş arayüz bileşenleri ve performans odaklı SQL sorguları kullanılarak tam otomasyon sağlayacak şekilde tasarlanmıştır.
+Modern bir işletmenin stok, cari (müşteri/firma), fatura, personel, gider ve kasa yönetimini tek bir merkezden güvenli ve optimize bir şekilde gerçekleştirebilmesi amacıyla geliştirilmiş **Kurumsal (Enterprise) düzeyde bir masaüstü otomasyon yazılımıdır**.
 
 ---
 
